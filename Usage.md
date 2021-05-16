@@ -76,6 +76,7 @@ workshop-581951281::::UI Tweaks
 workshop-588953061::::Generation Options+
 
 # Core cosmetic mods
+workshop-606780411::::Archived portraits
 workshop-1257292211::::Tactical View Toggle
 workshop-1354192567::::+ Loading Screens
 workshop-1410214921::::Additional Banter
