@@ -4,7 +4,9 @@
 1. Open "File" > "Preferences" and verify that "Invisible Inc Install Path" points to your Invisible Inc install.
     * The default path for a Steam install of the game is selected by default.
     * If you update the install path, also update the "Mod-Cache Path" to a new "mods-cache" folder within the install path.
-2. "Cache" > "Import Installed Mods" to 
+2. "Cache" > "Import Installed Mods" to populate the download cache with all currently installed mods.
+    * Steam workshop mods will be automatically selected, once the manager has confirmed the workshop ID.
+    * Non-steam mods can be manually selected for import with their current folder name.
 
 # Common Tasks
 
