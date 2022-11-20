@@ -20,6 +20,14 @@
 2. Check or uncheck the mods, as desired.
 3. Click "Apply Changes" (bottom corner of the page) to install/remove the selected mods.
 
+## Download New Mods
+
+1. "Cache" > "Add Workshop Mod"
+2. Paste in the steam workshop URL (Example: https://steamcommunity.com/sharedfiles/filedetails/?id=2660875942) for any number of mods, one per line.
+3. Click "Ok" to download the mods.
+4. Returning to the main "Mods" page, search for the newly downloaded mods and click the checkbox to mark them for installation.
+5. Click "Apply Changes" (bottom corner of the page) to install the selected mods.
+
 # Configuration
 
 ## Invisible Inc Install Path
