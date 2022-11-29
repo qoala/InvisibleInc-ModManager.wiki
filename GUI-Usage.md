@@ -1,3 +1,4 @@
+![image](https://user-images.githubusercontent.com/512290/204663857-9a0c2331-0dee-430a-96fe-d77293033cf7.png)
 
 # First Time Setup
 
@@ -24,7 +25,7 @@ The mod manager automatically checks for the following steps on startup.
 
 1. Search for mods by typing a name into the search box at the top of the "Mods" page.
 2. Check or uncheck the mods, as desired.
-3. Edit the "Target Alias" column as necessary, if customizing the installed folder names.
+3. Edit the "Target Alias" column as necessary, if customizing the installed folder names. (Example: Installing Programs Extended as `pe` instead of `workshop-555765765`, as in the screenshot)
 4. Click "Apply Changes" (bottom corner of the page) to install/remove the selected mods.
 
 ## Download New Mods
